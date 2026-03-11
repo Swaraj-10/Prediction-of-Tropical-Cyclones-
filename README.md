@@ -40,15 +40,23 @@ Cyclone intensity grade label
 
 # Project Workflow
 
-# Data Preparation
+The project follows a structured machine learning pipeline beginning with data preparation and ending with prediction using the best performing model.
 
-The datasets were loaded using pandas and inspected to understand their structure. Missing values and irregular entries were handled during preprocessing to ensure consistency. Relevant columns were selected and prepared for model training.
+## 1 Data Preparation
 
-Categorical labels representing cyclone intensity grades were processed so that they could be used in classification models.
+The datasets were loaded using pandas and inspected to understand their structure. Missing values and irregular entries were handled during preprocessing to ensure the dataset was clean and suitable for machine learning training.
 
-# Feature Selection
+### Key Steps
 
-The following meteorological parameters were used as input features for the machine learning models.
+Loaded CSV datasets using pandas  
+Handled missing values and inconsistent entries  
+Cleaned and structured the dataset for modelling
+
+## 2 Feature Selection
+
+Relevant meteorological parameters were selected as input features for the machine learning models. These variables represent atmospheric conditions associated with cyclone formation and intensity.
+
+### Selected Features
 
 Central Pressure  
 Maximum Sustained Surface Wind  
@@ -57,34 +65,33 @@ Latitude
 Longitude  
 Time based attributes
 
-These variables represent atmospheric conditions that influence cyclone formation and intensity.
+## 3 Model Training
 
-# Machine Learning Models
+Multiple supervised machine learning models were trained using the Scikit-learn library. The objective was to compare different algorithms and identify the most suitable one for cyclone intensity classification.
 
-Several supervised classification models were trained using the Scikit-learn library.
+### Models Used
 
 Logistic Regression  
 Decision Tree Classifier  
 Random Forest Classifier
 
-Each model was trained using the training dataset and evaluated using the testing dataset.
+## 4 Model Evaluation
 
-# Model Evaluation
+The trained models were evaluated using the testing dataset to measure their predictive performance. Standard classification metrics were used to analyse the effectiveness of each algorithm.
 
-The performance of each model was assessed using standard classification metrics.
+### Evaluation Metrics
 
 Accuracy Score  
 Precision  
 Recall  
-F1 Score
+F1 Score  
+Classification Report
 
-A classification report was generated to evaluate how effectively the models predicted the different cyclone intensity grades.
+## 5 Final Prediction
 
-# Best Performing Model
+After comparing the performance of the trained models, the Random Forest Classifier demonstrated the strongest overall performance. Due to its ability to capture complex relationships between meteorological parameters, it was selected as the final model.
 
-Among the models tested, the Random Forest Classifier achieved the best overall performance. The ensemble structure of the algorithm allows it to capture complex relationships between meteorological variables and cyclone intensity levels.
-
-The final model was trained using the Random Forest algorithm and used to generate predictions on the testing dataset.
+The trained Random Forest model was then used to generate predictions for unseen cyclone observations.
 
 # Implementation Example
 
@@ -98,6 +105,19 @@ rf.fit(X_training, Y_training)
 y_pred = rf.predict(X_testing)
 ```
 
+# Project Structure
+
+cyclone-intensity-prediction/
+
+data/  
+training_dataset.csv  
+testing_dataset.csv  
+
+notebooks/  
+tropical_cyclone_prediction.ipynb  
+
+README.md
+
 # Technologies Used
 
 Python  
@@ -106,6 +126,16 @@ NumPy
 Scikit-learn  
 Jupyter Notebook
 
+# How to Run
+
+Clone the repository and install the required dependencies.
+
+pip install pandas numpy scikit-learn jupyter
+
+Open the notebook and run all cells.
+
+jupyter notebook
+
 # Applications
 
 Early cyclone intensity estimation  
@@ -113,8 +143,16 @@ Support for meteorological analysis
 Improvement of disaster preparedness systems  
 Exploratory study of machine learning in atmospheric science
 
+# Citation
+
+If you use this work, please cite the publication.
+
+Prediction of Indian Tropical Cyclones using Machine Learning.  
+Published in the proceedings of the International Conference on Advanced Computational and Communication Paradigms (ICACCP),  
+Advanced Computational and Communication Paradigms.
+
 # Conclusion
 
 This project demonstrates how machine learning techniques can assist in predicting cyclone intensity using historical atmospheric observations. By learning relationships between pressure, wind speed, and geographical indicators, classification models can provide an additional computational approach for analysing cyclone behaviour.
 
-Future improvements may include expanding the dataset, incorporating additional meteorological parameters, and exploring more advanced machine learning or deep learning models to improve predictive performance.
+Future improvements may include expanding the dataset, incorporating additional meteorological parameters, and exploring more advanced machine learning or deep learning models to further improve predictive performance.
