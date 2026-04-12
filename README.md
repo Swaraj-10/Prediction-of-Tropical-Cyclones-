@@ -8,6 +8,9 @@ The goal of the project is to analyse relationships between atmospheric indicato
 
 This research work has been accepted at the International Conference on Advanced Computational and Communication Paradigms (ICACCP) and is published in the conference proceedings book titled Advanced Computational and Communication Paradigms.
 
+Read the full paper here:  
+https://link.springer.com/chapter/10.1007/978-3-032-13544-5_27
+
 The work presents the application of machine learning techniques for analysing meteorological parameters and predicting cyclone intensity levels in the Indian Ocean region.
 
 # Problem Statement
@@ -149,7 +152,8 @@ If you use this work, please cite the publication.
 
 Prediction of Indian Tropical Cyclones using Machine Learning.  
 Published in the proceedings of the International Conference on Advanced Computational and Communication Paradigms (ICACCP),  
-Advanced Computational and Communication Paradigms.
+Advanced Computational and Communication Paradigms.  
+https://link.springer.com/chapter/10.1007/978-3-032-13544-5_27
 
 # Conclusion
 
